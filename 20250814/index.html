@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <META charset="UTF-8">
+  <META name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel = "stylesheet" href = "css/style.css">
+  <title>배열 변경 사이트</title>
+</head>
+<body>
+<!--  <h2>-->
+<!--    제일 좋아하는 과목은?-->
+<!--  </h2>-->
+<!--  <form>-->
+<!--    <input type = "radio" name = "subject" value = "HTML"-->
+<!--           class = "radio">HTML<br>-->
+<!--    <input type = "radio" name = "subject" value = "CSS"-->
+<!--           class = "radio">CSS<br>-->
+<!--    <input type = "radio" name = "subject" value = "JS"-->
+<!--           class = "radio">자바스크립트<br>-->
+<!--    <button id = "submit" type = "submit "  onclick = "findSubject()">답안지 제출-->
+<!--    </button>-->
+<!--  </form>-->
+<input type = "text" id = "arrayInput" >
+<input type = "button" id = "addButton" value = "배열에 추가하기" onclick = "addButton()">
+<br>
+<p>현재 배열의 값: <span id="arrayResult"></span></p>
+<button id = "Shift" onclick="shift()">Shift로 꺼내기</button>
+<button id = "Pop" onclick="Pop()">Pop으로 꺼내기</button>
+<br>
+<button id = "Reverse" onclick="Reverse()">Reverse로 뒤집기</button>
+<button id = "Sort" onclick="Sort()">Sort로 정렬하기</button>
+<br>
+<button id = "Slice" onclick="Slice()">Slice로 배열 없애기</button>
+</body>
+<script src = "js/app.js"></script>
+</html>

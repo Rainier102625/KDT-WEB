@@ -1,0 +1,16 @@
+.input-generally{
+  box-sizing: border-box;
+  width: 42%; /* 너비를 300픽셀로 설정 */
+}
+.input-birth{
+  box-sizing: border-box;
+  width: 15%;
+}
+.textarea-generally{
+  box-sizing: border-box;
+  width: 100%;
+}
+.success { color: blue; }
+.error { color: red; }
+
+
