@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="login:war exploded" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2905b692-8497-4b01-93ae-d70b6190f611" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/Action.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/ActionForward.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardAddAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardDeleteAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardDetailAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardFrontController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardListAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardModifyAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardModifyView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardReplyAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/action/BoardReplyView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/db/BoardBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Board/src/main/java/net/board/db/BoardDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Filupload/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/.idea/webContexts.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/java/com/example/jdbc_jsp/dbcp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/DBConnection.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/DBConnectionPre.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/DBSet.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/Event/bottom.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/Event/middle.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/Event/top.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC_JSP/src/main/webapp/dbcpAPI.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo1/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/JoinForm.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/JoinProcess.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/META-INF/context.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Main.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Member_delete.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Member_deleteProcess.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Member_into.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Member_into_update.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/Member_list.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/loginForm.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/loginProcess.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/logout.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../untitled/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileDownload.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileDownload.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileUpload.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileUpload.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileUploadForm.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/../Filupload/src/main/webapp/fileUploadForm.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../calculator/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../calculator/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../calculator/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../calculator/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../calculator/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../calculator/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../calculator/calculator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../calculator/calculator.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jsp File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Rainier102625&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Rainier102625/KDT-WEB.git&quot;,
+    &quot;accountId&quot;: &quot;0aef5a5c-5502-481d-9d36-bf24488ff013&quot;
+  }
+}</component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="32G8RaqHyI73dVf9fUuWUQxqCxH" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Tomcat Server.Tomcat 9.0.108.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="Tomcat 9.0.108" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="Tomcat 9.0.108" ALTERNATIVE_JRE_ENABLED="false" nameIsGenerated="true">
+      <option name="OPEN_IN_BROWSER_URL" value="http://localhost:8081/login_war_exploded/loginForm.jsp" />
+      <option name="BROWSER_ID" value="98ca6316-2f89-46d9-a9e5-fa9e2b0625b3" />
+      <option name="UPDATING_POLICY" value="update-resources" />
+      <deployment>
+        <artifact name="login:war exploded">
+          <settings>
+            <option name="CONTEXT_PATH" value="/login_war_exploded" />
+          </settings>
+        </artifact>
+      </deployment>
+      <server-settings>
+        <option name="BASE_DIRECTORY_NAME" value="b655acbe-f50e-4ded-af14-2fc63b3cfc07" />
+        <option name="HTTP_PORT" value="8081" />
+      </server-settings>
+      <predefined_log_file enabled="true" id="Tomcat" />
+      <predefined_log_file enabled="true" id="Tomcat Catalina" />
+      <predefined_log_file id="Tomcat Manager" />
+      <predefined_log_file id="Tomcat Host Manager" />
+      <predefined_log_file id="Tomcat Localhost Access" />
+      <RunnerSettings RunnerId="Debug">
+        <option name="DEBUG_PORT" value="6514" />
+      </RunnerSettings>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Cover">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Debug">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Profile">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Run">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <method v="2">
+        <option name="Make" enabled="true" />
+        <option name="BuildArtifacts" enabled="true">
+          <artifact name="login:war exploded" />
+        </option>
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26927.53" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.26927.53" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2905b692-8497-4b01-93ae-d70b6190f611" name="Changes" comment="" />
+      <created>1757035543848</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757035543848</updated>
+      <workItem from="1757035546156" duration="5000" />
+      <workItem from="1757035560997" duration="22229000" />
+      <workItem from="1758180580759" duration="702000" />
+      <workItem from="1758193059369" duration="57000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

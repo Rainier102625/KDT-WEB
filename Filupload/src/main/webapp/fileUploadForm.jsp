@@ -10,6 +10,7 @@
 <head>
     <title>Title</title>
 </head>
+
 <body>
 <form method="post" action="fileUpload.jsp" enctype="multipart/form-data">
     <table border="1" cellspacing="0">

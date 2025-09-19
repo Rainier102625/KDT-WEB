@@ -48,6 +48,6 @@
     <input type = "hidden" name = "filename2" value="<%=filename2%>">
 </form>
 <a href="#" onclick="javascript:document.fileCheck.submit()">업로드 페이지 이동</a>
-<a href="#" onclick="javascript:document.fileCheck.submit()">다운로드 페이지 이동</a>
+<a href="fileDownload.jsp">다운로드 페이지 이동</a>
 </body>
 </html>
